@@ -1,0 +1,15 @@
+# Ignore large audio datasets
+MLEndHWII_sample_800/
+MLEndHWII_sample_400/
+feature_cache/
+
+# Ignore raw audio and large data files
+*.wav
+*.zip
+*.mp3
+*.npy
+*.pkl
+*.cache
+
+# Misc
+.DS_Store
